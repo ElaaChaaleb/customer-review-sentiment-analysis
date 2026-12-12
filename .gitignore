@@ -1,0 +1,16 @@
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+
+# Private or large source files
+REVIEWS.csv
+*.csv
+*.pdf
+
+# Temporary files
+.ipynb_checkpoints/
